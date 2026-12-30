@@ -4,6 +4,11 @@
 
 兼容 **Antigravity、Claude Code、Codex、Cursor、OpenClaw** 等所有支持 `SKILL.md` 规范的 Agent 平台。
 
+> **✨ v3.0 重大升级（彻底解决跨平台“没有电影感”）**
+> - 新增独立导演核心手册 **`references/cinema-directing-bible.md`**：内置完整 NolanX 光学镜头词典（ARRI Master Primes / `35mm·50mm·85mm T1.8` / oval bokeh / halation / `35mm` 胶片颗粒 / `24fps` 动态模糊）、景别阶梯逻辑、`4:1 / 8:1+` 光比与空气介质、演员微表演节拍与 **6 点出镜前自检门禁**；
+> - 升级 **`references/nolanx-prompt-playbook.md`**：废除一刀切直线推镜锁死，拆为 **3A 标准电影特写（`15°–25°` 微弧推镜/呼吸手持）** 与 **3B 细框眼镜/静态数字安全特写（直推 / `≤10°` 微漂）**，并新增 **2B 方案 B 双人实景沉浸穿越模板**；
+> - 新增生图路由规范：优先自带 Nano Banana / `image-generator`，503/限流时降级 ToAPIs API，严禁人工 PIL 拼贴合成。
+
 > **真实生产基准（IP 2 实测）**
 > - **41 条合并母镜 + 3 条精准重拍（44 次生成，0 接口报错）**，总视频算力成本 **`$4.992`**（ToAPIs `muse-video-2` 720p）
 > - 较 106 镜逐句直拍省 **30%+ 成本** 与 **61% 任务数**，100% 单说话人池实现 **0 跨性别串音**
@@ -31,7 +36,7 @@ git clone https://github.com/eugenepoln5-del/alien-matrix-studio.git ~/.agents/s
 | :--- | :--- | :--- |
 | **0. 矩阵隔离与圣经** | 一集一新对话、一号一目录，锁定双主角英文词与 180° 轴线 | `references/bible-template.md` |
 | **1. 关键帧预检** | 只读子代理逐帧排查服化微差（锁紧胸上景）、HUD 乱码禁区、首尾帧对齐对 | 关键帧防穿帮清单 |
-| **2. NolanX 运镜 + 单人池** | 统一实景开场、单说话人合并母镜、**禁 BGM 干声后缀**、**静态时钟锁字**、首尾帧延时 morph | `references/nolanx-prompt-playbook.md` |
+| **2. NolanX 6 点门禁 + 单人池** | 光学镜头/景别阶梯/光比/分级运镜/微表演、方案 B 实景穿越、单说话人合并母镜、**禁 BGM 干声后缀**、**静态时钟锁字**、首尾帧延时 morph | `references/cinema-directing-bible.md`<br>`references/nolanx-prompt-playbook.md` |
 | **3. 4 条试拍门禁 → 并发放量** | 先验开场 / 延时神镜 / 9s 情绪核 / 结局，通过后并发提交并落盘台账防丢单 | `toapis_tracker.json` |
 | **4. 声学 + 接触表双质检** | 自动抓 `24kHz` 低码率异常、`F0/F3` 性别与共振峰核查、底噪干声与尾字余量、逐秒接触表 | `scripts/audit_audio_and_sheets.py` |
 | **5. Whisper DP 精剪 → ChatCut** | 词级时间戳单调 DP 对齐、原稿校正防同音词、`<=52` 字符字幕、免费深空配乐 `-7 dB` 平滑闪避、1080p 导出 + 首中尾质检 | `scripts/extract_whisper_timestamps.py`<br>`scripts/build_cut_plan.py`<br>`references/chatcut-and-distribution.md` |
@@ -94,6 +99,7 @@ alien-matrix-studio/
 ├── SKILL.md
 ├── references/
 │   ├── bible-template.md
+│   ├── cinema-directing-bible.md
 │   ├── nolanx-prompt-playbook.md
 │   └── chatcut-and-distribution.md
 └── scripts/

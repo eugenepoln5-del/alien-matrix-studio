@@ -1,4 +1,6 @@
-# NolanX Prompt Playbook (Muse Video 2 & Nano Banana 3)
+# NolanX Prompt Playbook (Muse Video 2 & Nano Banana)
+
+> **MANDATORY PREREQUISITE (v3.0)**: Read [`cinema-directing-bible.md`](./cinema-directing-bible.md) first! Every prompt below must pass the **6-Point Cinema Pre-Flight Checklist** (ARRI/focal length + T1.8 DoF, shot-size escalation, `4:1`/`8:1` lighting ratio & atmosphere, ONE motivated camera move separated from subject motion, playable actor micro-beats, and 180° axis + dry audio).
 
 Battle-tested templates for sci-fi dialogue episodes. Always insert your IP's verbatim character & axis lock phrases from `BIBLE.md`.
 
@@ -22,33 +24,84 @@ Battle-tested templates for sci-fi dialogue episodes. Always insert your IP's ve
 ## 2. Opening Wide Hook (`first_frame_image` only, `7–8s`)
 
 ```text
-Cinematic sci-fi medium-wide two-shot inside <unified stage overlooking planet/city>.
-Slow continuous NolanX dolly push-in along the center axis toward <central hologram>
-between the two figures (never zoom tightly into small side HUD cards).
-On the <left/right>, <HUMAN_LOCK> leans slightly forward facing <right/left>,
-gesturing toward the hologram and asking in a clear natural American male voice:
+Cinematic 35mm anamorphic medium-wide two-shot (ARRI Master Primes feel, subtle 35mm film grain,
+natural 24fps motion blur, 4:1 dramatic lighting ratio) inside <unified stage overlooking planet/city>.
+Camera motion: slow continuous Steadicam 20-degree arc push-in gliding past subtle foreground
+<glass ribs / dust motes / mist> toward the tension between the two figures (never zoom tightly
+into small side HUD cards).
+Lighting & atmosphere: <key direction>, crisp rim light separating hair/shoulders from deep smoky
+shadows, <haze/embers/mist> drifting softly through the light beam.
+Subject motion: On the <left/right>, <HUMAN_LOCK> leans slightly forward with asymmetric posture,
+jaw tense, eyes locked on the alien, asking urgently in a <HUMAN_VOICE_LOCK>:
 "<LINE_H1>"
-On the <right/left>, <ALIEN_LOCK> listens calmly facing <left/right>.
-Smooth photorealistic 35mm cinema look, subtle holographic shimmer, crisp lip-sync.
+On the <right/left>, <ALIEN_LOCK> holds quiet commanding stillness facing <left/right>, subtle
+micro-blink before responding.
+Highlight bloom and halation on bright edges, crisp lip-sync.
 NO background music, NO ambient score or synth pad, dry clean dialogue voice only.
 ```
 
 ---
 
-## 3. Pooled Single-Speaker Close-Up (`first_frame_image` only, `8–11s`)
+## 2B. Scheme B On-Location Immersive Two-Shot (`first_frame_image` only, `6–10s`)
+
+Use when both characters stand directly inside prehistoric/cosmic/apocalyptic environments:
+
+```text
+Prestige 50mm T2.0 anamorphic medium-wide two-shot (2.35:1 intent, ARRI Master Primes texture,
+subtle 35mm film grain, organic halation, 8:1 moody contrast) set directly inside <location>.
+Camera motion: slow lateral Steadicam parallax slide drifting <left-to-right / right-to-left> past
+foreground <rock edge / embers / mist / ferns> (ONE dominant move only; keep horizon steady).
+Lighting & atmosphere: <motivated key from fire/sky/magma/caustics>, wrapping natural rim light
+across both characters' hair, faces, and outerwear; <drifting ash / sea-snow / rain / windblown
+spores> moving naturally across foreground and background depth planes.
+Subject motion (asymmetric, non-mannequin): On screen-<left/right>, <CHAR_A_LOCK> <crouches / rests
+hand on rock / shifts weight leaning forward>, eyes darting briefly toward <environmental threat>
+then locking onto <CHAR_B>. On screen-<right/left>, <CHAR_B_LOCK> holds composed grounded stillness
+facing screen-<opposite>, hair and cloth responding realistically to wind/environment.
+<SPEAKER> speaks in a <VOICE_LOCK> (clean 0.7s silent reaction beat between lines):
+"<LINE_1>"
+NO background music, NO ambient score or synth pad, dry clean dialogue voice only.
+```
+
+---
+
+## 3. Pooled Single-Speaker Close-Up (Risk-Graded, `first_frame_image` only, `8–11s`)
 
 Group 2–4 concise lines from the **same speaker** with `0.6–0.9s` pauses, then slice & intercut in post!
 
+### 3A. Standard Unobstructed Cinema Close-Up (Default — Dynamic & Film-Like!)
 ```text
-Tight chest-up cinematic close-up of <CHARACTER> facing 3/4 screen-<direction> on the <stage>.
+Intimate 85mm T1.8 ARRI Master Primes MCU-to-CU of <CHARACTER> facing 3/4 screen-<direction> on
+the <stage>, oval bokeh background, subtle 35mm film grain, organic highlight halation, 4:1–8:1
+dramatic lighting ratio with crisp backlight rim on hair and cheek against deep shadow on the far side.
+<CHARACTER_LOCK>. Keep framing strictly tight chest-up.
+Camera motion: smooth 15-to-25-degree Steadicam micro-arc push-in wrapping gently around the
+subject's eyeline (OR subtle breathing handheld drift) — alive and motivated, never dead-locked.
+Subject motion & acting: Character maintains off-screen <direction> eye-line with subtle playable
+beats (tiny inhale, jaw set, momentary flicker of awe/warning, soft blink rhythm). Speaks in a
+<VOICE_LOCK> with clean 0.7-second silent pauses:
+(<acting beat 1: e.g., low warning stare>) "<LINE_1>"
+(<acting beat 2: e.g., slight lean in, quiet certainty>) "<LINE_2>"
+(<acting beat 3: e.g., calm stillness as eyes harden>) "<LINE_3>"
+Crisp lip-sync, natural 24fps motion blur, <subtle wind/atmosphere drifting softly in background>.
+NO background music, NO ambient score or synth pad, dry clean dialogue voice only.
+```
+
+### 3B. Eyewear / Delicate-Prop Safe Close-Up (Only for Thin Glasses or Frozen Digits)
+```text
+Intimate 85mm T1.8 ARRI Master Primes tight chest-up close-up of <CHARACTER> facing 3/4
+screen-<direction> on the <stage>, oval bokeh background, subtle 35mm film grain, organic halation,
+4:1–8:1 sculpted key/rim contrast with <motivated light reflection gently grazing glasses>.
 <CHARACTER_LOCK>. Keep framing strictly tight chest-up (never pull back to show lower pockets).
-Ultra-steady straight-ahead gentle slow dolly push-in ONLY (NEVER orbit, NEVER swing around,
-NEVER pan sideways). Character keeps head up and eyes fixed off-screen <direction> throughout
-all lines (NO heavy sighs or gasps). Speaks in a <VOICE_LOCK> with clean 0.7-second silent pauses:
+Camera motion: ultra-steady straight-ahead gentle slow dolly push-in (or <=10-degree subtle lateral
+drift) to keep thin eyewear frames/details razor-stable without warping.
+Subject motion & acting: Head held steady facing off-screen <direction>, playable micro-expression
+arc across eyes, brows, and breath (NO heavy gasps). Speaks in a <VOICE_LOCK> with clean 0.7-second
+silent pauses:
 (<acting beat 1>) "<LINE_1>"
 (<acting beat 2>) "<LINE_2>"
 (<acting beat 3>) "<LINE_3>"
-Stable glasses/features, crisp lip-sync, 85mm cinema lens.
+Stable glasses/features, crisp lip-sync, 24fps natural motion blur.
 NO background music, NO ambient score or synth pad, dry clean dialogue voice only.
 ```
 
@@ -89,11 +142,14 @@ throughout the entire clip (NEVER tick, NEVER count seconds, NEVER change or mor
 
 ```text
 Emotional centerpiece 9-second unbroken glacial dolly push-in on <CHARACTER> facing 3/4
-screen-<direction>, gliding smoothly from tight chest-up into an intimate eye-level close-up.
+screen-<direction>, gliding smoothly from MCU into an intimate eye-level ECU on an 85mm T1.8
+ARRI Master Primes lens (oval bokeh, subtle 35mm film grain, highlight halation, 8:1 chiaroscuro
+lighting ratio with crisp cool rim separating hair/shoulder from deep shadow).
 For the first 3.5 seconds they remain completely silent, mouth closed, as curiosity dissolves
-into quiet awe. Then they exhale softly and whisper in a hushed <VOICE_LOCK>: "<KEY_LINE>"
-For the final 3.5 seconds they hold a still, breathless gaze as the camera continues its slow
-hypnotic push. Masterpiece 85mm T1.8 cinema portrait, natural lip-sync.
+into quiet awe (tiny micro-blink, breath steadying, jaw relaxing). Then they exhale softly and
+whisper in a hushed <VOICE_LOCK>: "<KEY_LINE>"
+For the final 3.5 seconds they hold a still, breathless gaze as the camera keeps gliding forward.
+Natural 24fps motion blur, authentic lip-sync.
 NO background music, NO ambient score or synth pad, dry clean dialogue voice only.
 ```
 
@@ -109,11 +165,14 @@ NO background music, NO ambient score or synth pad, dry clean dialogue voice onl
 ## 8. Finale Wide Shot (`first_frame_image` only, `8s`)
 
 ```text
-Smooth glacial dolly pull-back combined with a subtle sideways parallax drift past <window/planet>.
-<ALIEN_LOCK> speaks softly in a clear calm cool young woman's voice (NEVER male voice):
-"<PENULTIMATE_LINE>" (1.5-second serene pause) "<FINAL_LINE>"
+Smooth glacial 35mm anamorphic dolly pull-back combined with subtle sideways parallax drift past
+<window/planet/cliff edge> (ARRI Master Primes look, 8:1 somber lighting ratio, rim-lit silhouettes,
+fine 35mm film grain, drifting atmospheric haze/dust).
+<ALIEN_LOCK> speaks softly in a <ALIEN_VOICE_LOCK>:
+"<PENULTIMATE_LINE>" (1.5-second serene pause, subtle stillness) "<FINAL_LINE>"
 In the final 1.8 seconds, the camera settles into a dead-still emotional hold on both solitary
-silhouettes gazing out into deep space, poised for a sharp cut to black.
+silhouettes dwarfed by deep space/horizon, poised for a sharp cut to black.
+NO background music, NO ambient score or synth pad, dry clean dialogue voice only.
 ```
 
 ---

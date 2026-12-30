@@ -1,9 +1,9 @@
 ---
 name: alien-matrix-studio
-description: End-to-end industrial SOP for sci-fi alien x human dialogue video matrices (YouTube 16:9 + TikTok 3:4/9:16). Covers multi-IP Universe Bible locking, NolanX camera choreography, single-speaker Muse Video 2 pooling with dry-voice lock, first-last frame timelapse morphs, 4-clip pilot gate, objective F0/F3 acoustic + contact-sheet QA, Faster-Whisper DP tight-cutting into ChatCut Desktop with ducked sci-fi BGM & cinema captions, and CTR-safe cover/vertical distribution packs.
+description: End-to-end industrial SOP for sci-fi alien x human dialogue video matrices (YouTube 16:9 + TikTok 3:4/9:16). Covers multi-IP Universe Bible locking, full NolanX Cinema Directing Bible & 6-point cinema gate (ARRI/T1.8 lenses, shot-size escalation, 4:1/8:1 lighting ratio, risk-graded camera choreography, Scheme B on-location immersion, actor micro-performance), single-speaker Muse Video 2 pooling with dry-voice lock, first-last frame timelapse morphs, 4-clip pilot gate, objective F0/F3 acoustic + contact-sheet QA, Faster-Whisper DP tight-cutting into ChatCut Desktop with ducked sci-fi BGM & cinema captions, and CTR-safe cover/vertical distribution packs.
 ---
 
-# Alien Matrix Studio v2.0
+# Alien Matrix Studio v3.0
 
 A battle-tested, **6-stage industrial pipeline** for producing high-retention sci-fi dialogue episodes (5-minute YouTube 16:9 documentaries + full 9:16 TikTok cinema vertical packs) for under **$5 per episode** in video generation spend.
 
@@ -14,10 +14,10 @@ A battle-tested, **6-stage industrial pipeline** for producing high-retention sc
 ## Stage 0 — Matrix Isolation & Universe Bible (`BIBLE.md`)
 
 1. **One episode per fresh session, one folder per IP/episode.** Never mix two series or cast members in the same conversation context.
-2. Create or read your local `BIBLE.md` before generating anything (template: [references/bible-template.md](references/bible-template.md)). Lock:
-   - Character physical lock phrases (verbatim English prompt anchors).
-   - **180° screen axis** per IP (e.g. IP A: Alien Left `→` / Human Right `←`; IP B: Human Left `→` / Alien Right `←`).
-   - Approved public image URLs & retired-asset quarantine (`_RETIRED_*` files must never be uploaded or passed to models).
+2. **Before writing ANY storyboard, keyframe, or video prompt, read BOTH:**
+   - Your local `BIBLE.md` (template: [references/bible-template.md](references/bible-template.md)) — locking character English anchors, **180° screen axis** per IP (e.g. IP A: Alien Left `→` / Human Right `←`; IP B: Human Left `→` / Alien Right `←`), voice gender locks, approved public URLs, and `_RETIRED_*` asset quarantine.
+   - **[references/cinema-directing-bible.md](references/cinema-directing-bible.md)** (**v3.0 mandatory**) — locking ARRI/focal-length optics, shot-size escalation, `4:1`/`8:1+` lighting ratios, risk-graded motivated camera choreography, and playable actor micro-beats so every agent platform (Codex, Antigravity, Claude Code, Cursor) outputs identical prestige cinema quality.
+3. **Image-generation routing rule**: Prefer your host's built-in Nano Banana / `image-generator` first; fall back to ToAPIs `gemini-nano-banana-3` API on 503/rate-limits. **Never** manually stitch/composite banners or key art with PIL/FFmpeg.
 
 ---
 
@@ -31,12 +31,22 @@ Before spending any video credits, inspect every approved 16:9 keyframe using a 
 
 ---
 
-## Stage 2 — NolanX Motion + Single-Speaker Pooling
+## Stage 2 — NolanX 6-Point Cinema Gate + Single-Speaker Pooling
 
-See [references/nolanx-prompt-playbook.md](references/nolanx-prompt-playbook.md) for copy-ready prompt templates.
+Read [references/cinema-directing-bible.md](references/cinema-directing-bible.md) and [references/nolanx-prompt-playbook.md](references/nolanx-prompt-playbook.md) before drafting prompts.
 
-1. **Never open on a black void or random B-roll montage.** Open inside a unified cinematic sci-fi stage (observation deck / starship bridge) establishing both characters and the central hook hologram immediately.
-2. **One dominant camera move per shot** — eliminate locked-off tripod stiffness: slow center-axis dolly push-in, 30° micro-arc glide, crane descent, lateral parallax truck, and one unbroken **8–9s glacial push-in** for the episode's emotional centerpiece. Reserve a hard cut to `#000000` black strictly for the final 1.5s.
+1. **Never open on a black void or random B-roll montage.** Open in the first 1–3s mid-conflict inside a unified cinematic sci-fi stage (observation deck, coastal cliff, starship bridge, or **Scheme B on-location immersion** directly inside the episode's live world).
+2. **Pass the mandatory 6-Point Cinema Pre-Flight Gate on EVERY shot**:
+   - ① **Optical lens & texture**: ARRI Master Primes feel, explicit focal length (`24/35/50/85mm T1.8`), oval bokeh, highlight halation, subtle `35mm` film grain, `24fps` natural motion blur. **Banned vague filler**: `"very cinematic"`, `"beautiful"`, `"cool lighting"`.
+   - ② **Shot-size escalation**: Deliberate scale/angle contrast (`EWS → WS → MW/OTS → MCU/CU → ECU`). Never stack consecutive symmetrical "standing mannequin" frames.
+   - ③ **Lighting ratio (`4:1` / `8:1+`) & atmosphere**: Specify key direction, crisp rim/backlight separation, shadow density, and atmospheric medium (`mist`, `ash`, `embers`, `dust motes`, `smoke`). Flat `1:1–2:1` commercial lighting is banned.
+   - ④ **Risk-graded motivated camera move** (ONE dominant move, separated strictly from `subject motion`):
+     - *Wide / Two-Shot / Scheme B*: lateral Steadicam parallax slide past foreground elements, `20°–30°` Steadicam arc, crane descent, low-angle tilt-up, or glacial pull-back.
+     - *Standard Close-Up (Template 3A)*: **`15°–25°` Steadicam micro-arc push-in**, breathing handheld drift, or unbroken **8–9s glacial `MCU → ECU` push**.
+     - *Eyewear / Delicate-Prop Close-Up (Template 3B)*: **only** thin wire-frame glasses or static HUD digits restrict to straight-ahead push-in or `≤10°` drift to prevent warping.
+     - Reserve a hard cut to `#000000` black strictly for the final `1.5s`.
+   - ⑤ **Playable actor micro-performance**: Objective + subtext + physical micro-beats (silent gaze before gut-punch lines, jaw tension, inhale/exhale, eye-lock rhythm, asymmetric weight shift) — never write just `"speaks calmly"`.
+   - ⑥ **180° axis & match-on-action**: Enforce IP screen direction and cut on active motion.
 3. **100% single-speaker pooling (cuts cost 30–40% & eliminates voice bleed)**:
    - Group 2–4 lines of the **same character** into one `6–11s` master clip with `0.6–0.9s` pauses, then intercut in post! Never mix male and female dialogue inside one single-speaker close-up.
    - Always pass **only `first_frame_image`** so camera motion stays unlocked — **except** intentional locked-frame timelapse morphs where `first_frame_image` + `last_frame_image` share identical geometry.
