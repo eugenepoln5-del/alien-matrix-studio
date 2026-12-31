@@ -1,23 +1,29 @@
-# NolanX Prompt Playbook (Muse Video 2 & Nano Banana)
+# NolanX Prompt Playbook v3.5 (Muse Video 2 & Nano Banana)
 
-> **MANDATORY PREREQUISITE (v3.0)**: Read [`cinema-directing-bible.md`](./cinema-directing-bible.md) first! Every prompt below must pass the **6-Point Cinema Pre-Flight Checklist** (ARRI/focal length + T1.8 DoF, shot-size escalation, `4:1`/`8:1` lighting ratio & atmosphere, ONE motivated camera move separated from subject motion, playable actor micro-beats, and 180° axis + dry audio).
+> **MANDATORY PREREQUISITE (v3.5)**: Read [`cinema-directing-bible.md`](./cinema-directing-bible.md) first! Every prompt below must pass the **8-Point Cinema Pre-Flight Checklist** (optical lens + DoF, shot-size escalation & `<=12%` scale anchor, `4:1`/`8:1+` lighting ratio, 1 action + 1 monotonic camera move, playable micro-beats, 180° axis + dry audio, 4-ledger continuity, and anti-ping-pong + 3-mode voice tagging).
 
 Battle-tested templates for sci-fi dialogue episodes. Always insert your IP's verbatim character & axis lock phrases from `BIBLE.md`.
 
 ---
 
-## 1. Mandatory Suffixes (Append to Every Video Clip)
+## 1. Mandatory Suffixes & 3-Mode Voice Tagging
 
-- **Character dialogue clip**:
+Append one dry-audio suffix to EVERY video clip (prevents clashing baked-in synth keys and keeps silent floors clean at `-65 dB` to `-200 dB`):
+
+- **Character dialogue clip (`SPEAKING`)**:
   ```text
-  NO background music, NO ambient score or synth pad, dry clean dialogue voice only.
+  [VOICE MODE: SPEAKING ON SCREEN] Clear lip-sync by <CHARACTER> ONLY. All other characters listen silently with mouth closed. NO background music, NO ambient score or synth pad, dry clean dialogue voice only.
   ```
-- **Pure B-Roll voiceover clip**:
+- **Silent reaction shot (`SILENT REACTION`)**:
   ```text
-  NO background music, NO ambient score or synth pad, dry clean female voiceover only.
+  [VOICE MODE: SILENT REACTION — MOUTH CLOSED] ZERO spoken dialogue, ZERO lip movement, mouth stays naturally closed throughout. Natural breathing, eye-blink, and subtle emotional shift only. NO background music, NO ambient score or synth pad, clean room silence only.
+  ```
+- **Pure B-Roll voiceover clip (`VOICEOVER`)**:
+  ```text
+  [VOICE MODE: VOICEOVER — NO SPEAKER ON SCREEN] <GENDER_LOCK> voiceover only (e.g., Clear calm cool young woman's voice, NEVER male voice). No talking faces on screen. NO background music, NO ambient score or synth pad, dry clean voiceover only.
   ```
 
-> **Why**: Without this suffix, video models often bake soft synth pads or piano beds into clips, causing clashing music keys across cuts when you score the episode in post. With the suffix, silent floors drop to `-65 dB` to `-200 dB`.
+> **Voice Consistency Rule**: Always run `scripts/audit_audio_and_sheets.py` across generated clips. If the same character's median F0 drifts **`>15 Hz`** across clips (sounds like a different voice actor), switch to unified TTS voiceover over reaction/B-Roll shots or regenerate that clip.
 
 ---
 
@@ -65,9 +71,60 @@ NO background music, NO ambient score or synth pad, dry clean dialogue voice onl
 
 ---
 
-## 3. Pooled Single-Speaker Close-Up (Risk-Graded, `first_frame_image` only, `8–11s`)
+## 2C. Matched-Lighting Over-the-Shoulder (`OTS`, `first_frame_image` only, `6–8s`)
 
-Group 2–4 concise lines from the **same speaker** with `0.6–0.9s` pauses, then slice & intercut in post!
+Restores physical proximity and spatial cinema lost when cutting isolated floating close-ups:
+
+```text
+Prestige 50mm T2.0 ARRI Master Primes over-the-shoulder (OTS) shot anchored inside the EXACT same
+<location, weather, and lighting ratio> as the scene's establishing two-shot.
+Foreground: softly blurred back-edge of <LISTENER_SHOULDER_AND_HAIR_EDGE> occupying the extreme
+<left/right> 20% of frame to lock spatial axis and depth.
+Midground in crisp focus: <SPEAKER_LOCK> facing 3/4 screen-<direction>, matching exact wardrobe,
+glasses shape, standing/seated posture, and emotional continuity from the previous shot.
+Camera motion: subtle slow forward push-in or gentle lateral drift staying cleanly behind the
+listener's shoulder line (ONE dominant move only; zero horizon tilt).
+Lighting & atmosphere: identical key/rim direction and <mist/ash/rain/dust> as the wide shot.
+[VOICE MODE: SPEAKING ON SCREEN] <SPEAKER> speaks in a <VOICE_LOCK> with 0.6s head/tail handles:
+"<LINE>"
+All foreground edges stay still; crisp lip-sync, 35mm film grain, organic halation, 24fps blur.
+NO background music, NO ambient score or synth pad, dry clean dialogue voice only.
+```
+
+---
+
+## 2D. Silent Reaction Shot Pool (`2–3s` usable, generate `4–5s`, `MOUTH CLOSED`)
+
+Cheap high-leverage coverage to overlay on J/L audio edits, hide splice points, and give gut-punch reveals real emotional weight:
+
+```text
+Intimate 85mm T1.8 ARRI Master Primes tight reaction close-up of <LISTENER_LOCK> inside the same
+<location, weather, lighting ratio> facing 3/4 screen-<direction> toward the off-screen speaker.
+Camera motion: gentle breathing handheld drift (or <=10-degree slow arc push-in if eyewear worn).
+Acting beat (silent): hears devastating news off-screen — tiny inhale, brow tightens faintly,
+eyes flick down briefly then lock back in with quiet dread.
+[VOICE MODE: SILENT REACTION — MOUTH CLOSED] ZERO spoken dialogue, ZERO lip movement, mouth stays
+naturally closed throughout. Clean room silence, NO background music, NO ambient score or synth pad.
+```
+
+---
+
+## 2E. 3-Angle Empty Scene Keyframe Trio & Reverse-Angle Flip (`Nano Banana`)
+
+Generate empty environment plates FIRST so every OTS/CU shares one believable world (zero teleporting between sun bridges and overcast towers):
+
+- **Plate A (Master Wide / Front Axis)**: `No people. Empty <location> viewed facing <compass direction>, <time of day & weather>, 4:1–8:1 key/rim light coming from screen-left, <foreground depth anchors>. 35mm anamorphic cinema plate, subtle film grain.`
+- **Plate B (Reverse Angle — Geometric Flip)**: Pass Plate A as reference and state explicitly: `No people. Exact 180-degree reverse camera angle inside the SAME <location, identical weather and time of day>. Geometrically flipped background: structures/light previously on screen-left are now on screen-right, key light now rakes from screen-right matching the physical sun/window/fire source. Zero new architecture or weather change.`
+- **Plate C (Awe Scale Establishing `EWS`)**: `Extreme wide establishing view of <location>, vast geological/cosmic scale, exact matching sky and palette, designed for human silhouettes <=12% frame height.`
+
+---
+
+## 3. Single-Speaker Close-Up (Risk-Graded, `first_frame_image` only, `6–9s`)
+
+> **⚠️ CRITICAL ANTI-PING-PONG WARNING (v3.5)**:
+> - **NEVER** reuse 2 dark-studio close-ups across unrelated outdoor/ship scenes (causes instant teleporting & outfit drift). Match lighting and environment to the scene's 3-angle plates!
+> - **NEVER** intercut two different clips that start from the **exact same static first frame** back-to-back (causes jarring camera "snap-back" and background time-reversal like falling meteors or crocodiles resetting). Always interpose a **B-Roll cutaway, OTS, or silent reaction shot** between clips from the same anchor frame!
+> - Keep clips concise (1–2 lines per beat with **`0.5–1.0s` head/tail trim handles**) instead of cramming 4 lines that force `0.00s` zero-gap cuts.
 
 ### 3A. Standard Unobstructed Cinema Close-Up (Default — Dynamic & Film-Like!)
 ```text

@@ -1,6 +1,6 @@
-# Cinema Directing Bible (NolanX Core — v3.0)
+# Cinema Directing Bible (NolanX Core — v3.5)
 
-> **Purpose**: Mandatory directing, optical, lighting, blocking, and motion grammar for ALL keyframes and video prompts in `alien-matrix-studio`. Built to give Codex and Antigravity identical prestige cinema taste (*Arrival* / *Interstellar* / *Dune* / *Andor*).
+> **Purpose**: Mandatory directing, optical, lighting, blocking, asset-variety, continuity, and motion grammar for ALL keyframes and video prompts in `alien-matrix-studio`. Built from the 2026-12-31 4-episode post-mortem audit to eliminate talking-head ping-pong, camera snap-back, teleporting continuity breaks, and dead audio.
 
 ---
 
@@ -107,13 +107,62 @@ Every clip needs **EXACTLY ONE dominant camera move** (never stack contradictory
 
 ---
 
-## 6. Mandatory 6-Point Cinema Pre-Flight Checklist
+## 6. Mandatory 8-Point Cinema Pre-Flight Checklist (v3.5)
 
-Before submitting ANY storyboard or video generation prompt, verify all 6 boxes:
+Before submitting ANY storyboard, keyframe, or video generation prompt, verify all 8 boxes:
 
 1. **Optical Lens**: Explicit focal length + aperture/DoF + film texture (`85mm T1.8`, `35mm grain`, `halation`, `24fps blur`)?
-2. **Shot-Size Escalation**: Deliberate scale/angle contrast vs previous shot (no back-to-back identical mannequin framing)?
+2. **Shot-Size Escalation & Scale**: Deliberate scale/angle contrast vs previous shot (no back-to-back identical mannequin framing; awe wides keep human height `<=12%` of frame)?
 3. **Lighting Ratio (`4:1` / `8:1+`)**: Named key direction + rim separation + shadow density + atmospheric medium (zero flat commercial light)?
-4. **Motivated Single Camera Move**: One clear dominant move (parallax slide / `20°–30°` arc / tilt-up / glacial push / pull-back) separated cleanly from subject motion?
+4. **One Action + One Monotonic Camera Move**: Passes the **6-slot lint** (`Move + Shot Size + Angle + Subject + Subject Motion + Lighting`), cleanly separating camera motion from subject motion?
 5. **Actor Micro-Performance**: Playable objective/eyeline/breathing/silence beat (not just `"speaks calmly"`)?
-6. **Continuity & Dry Audio**: Correct IP 180° axis + locked costume/prop traits + gender-locked voiceover + `NO background music, NO ambient score or synth pad, dry clean dialogue voice only.`?
+6. **180° Axis & Dry Audio**: Correct IP 180° axis + locked costume/prop traits + gender-locked voiceover + `NO background music, NO ambient score or synth pad, dry clean dialogue voice only.`?
+7. **4-Ledger Continuity Check**: Verified against Scene/Weather/Light, Costume/Glasses/Prop, Standing/Sitting/Axis, and Emotion/Setup-Payoff ledgers (zero mid-scene teleporting, outfit swaps, or crying-to-blank-stare resets)?
+8. **Anti-Ping-Pong & 3-Mode Voice Lock**: Adjacent cuts do NOT restart slow push-in from the exact same static frame; prompt explicitly tags `SPEAKING` / `SILENT REACTION (MOUTH CLOSED)` / `VOICEOVER (NO SPEAKER ON SCREEN)`.
+
+---
+
+## 7. Scene Asset Kit & Visual Variety Laws (Anti-"Talking-Head Podcast")
+
+> **Root lesson (2026-12-31 audit)**: Reusing 2 static close-up frames for 60%–82% of runtime turns sci-fi cinema into a boring wallpaper podcast. Enforce these hard minimums on EVERY episode:
+
+1. **Pure B-Roll Ratio: `40%–50%` of Total Runtime**
+   - Cover opening `0–20s` and finale climax with active visual anchors — **never** leave a `40–58s` zero-B-Roll desert.
+   - Show the script's visual spectacle directly (acid rain, asteroid streaks, subterranean burrows, biomass graphics, planetary scale) instead of having two faces describe it.
+2. **Per-Scene Asset Trio + Coverage Kit**
+   - **3-Angle Empty Scene Kit**: Generate matching **front angle / reverse angle (geometrically flipped background!) / wide establishing shot** under identical weather and lighting time-of-day.
+   - **Matched-Lighting OTS (Over-the-Shoulder)**: Place blurred foreground shoulder/hair edge to lock physical proximity and eye-lines inside the real scene (restores the spatial cinema of early successful cuts).
+   - **Silent Reaction Pool (`2–3s` cheap clips)**: Generate `3–4` silent listening/shock/realization clips (`MOUTH CLOSED`) per episode to lay over J/L audio edits and create genuine breathing pauses.
+3. **Patrice Vermette Scale Anchor (Awe Wides)**
+   - In planetary, canyon, volcanic, or megastructure `EWS`/`WS` reveals, frame human figures at **`<=12%` of frame height** so nature/architecture dominates the eye.
+4. **Post-Only Anti-Digital HUD Law**
+   - Never rely on video generators to animate multi-line numbers or micro-text. Any HUD/data overlay added in post must stay **`<=5` English words**, minimalist geometric linework, wide letter-spacing, subtle opacity, zero glossy neon sci-fi clutter.
+5. **Prop Turnaround Lock (`#2B2D30` Neutral Gray)**
+   - For recurring hero props (sample tubes, golden records, handheld consoles), lock a neutral `#2B2D30` 3-view turnaround sheet before generating multi-angle shots so geometry never morphs across cuts.
+6. **Script Economy & Story Craft**
+   - Cut **`~30%` filler 1-word back-channel lines** (`"Psyche?"`, `"The Sun?"`, `"Life?"`) that force mechanical ping-pong cuts.
+   - Connect scenes with **But / Therefore** causality (never flat `"And then..."`), plant a **3-beat visual motif**, and mirror the opening visual in the ending beat.
+
+---
+
+## 8. Continuity 4-Ledger, Decoupling & 3-Tier Glitch Triage
+
+### A. Mandatory 4-Ledger Table (Before Shot Generation)
+Fill one compact table before spending any credits:
+1. **Fact & Timeline Ledger** — what world/era/event is on screen; zero unmotivated time-skip jumps.
+2. **Scene / Weather / Lighting Ledger** — sky, light direction, ratio, atmosphere (prevents 12s teleports between sun-bridge and overcast glass tower).
+3. **Costume / Eyewear / Prop & Standing Ledger** — exact jacket pockets/zippers, glasses shape, standing vs seated posture, hands position, 180° screen direction (prevents wide-to-closeup outfit swaps and sit/stand flashes).
+4. **Emotion & Setup-Payoff Ledger** — exact emotional temperature entering/exiting every cut (prevents screaming/tearing up cutting straight to blank mannequin stare) + 3-beat motif payoffs.
+
+*Run a **3-Hat Self-Audit** before generation*: **Writer** (0–3s hook + But/Therefore + no filler) → **Script Supervisor** (4 ledgers + zero action repetition across cuts + axis) → **Producer** (40%–50% B-Roll budget + asset reuse safety without snap-back).
+
+### B. Editorial Shot vs Generation Segment Decoupling
+- **Editorial shot**: `1.5–4.5s` (driven by story tension and J/L rhythm).
+- **Generation clip**: `6–10s` (includes **`0.5–1.0s` head/tail trim handles**).
+- **FORBIDDEN**: Stuffing 4 alternating beat lines into one static-start clip and slicing them with `0.00s` gaps (causes audible end-syllable bleed like `"-ly"`, `"s"`, `"k"` and camera snap-back).
+
+### C. 3-Tier Glitch Triage & 2-Strike Rule
+Fix defective clips in strict cost order:
+1. **Tier 1 — Edit around it (`\$0`)**: Trim bad tail frames, cover with a `2–3s` silent reaction shot or B-Roll cutaway, apply `hflip` if symmetrical outfit breaks axis.
+2. **Tier 2 — Frame patch / inpaint (`low cost`)**: Extract clean frame 0, fix static HUD/logo/hair defect locally via Nano Banana edit, and patch or re-anchor.
+3. **Tier 3 — Regenerate (last resort)**: Only when core action/voice fails. **2-Strike Rule**: if a shot fails twice with the same prompt/framing, immediately simplify the camera move or change shot size — never burn credits repeating a broken recipe.
