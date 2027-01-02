@@ -1,114 +1,153 @@
 ---
 name: alien-matrix-studio
-description: End-to-end prestige SOP (v3.5) for sci-fi alien x human dialogue video matrices (YouTube 16:9 + TikTok 3:4/9:16). Covers 4-ledger continuity, NolanX 8-point cinema gate, 40%-50% pure B-Roll + 3-angle empty scene plates + OTS + silent reaction shot pools, anti-snap-back directing, F0 voice-consistency checks, 3-tier glitch triage, native 1080p ChatCut 4-track audio & dual-color highlight subtitles, automated blackbar/dark-outage/LUFS finishing (-14 LUFS / -1.5 dBTP), and CTR-safe cover/vertical distribution packs.
+description: Unified v4.0 end-to-end US YouTube cinematic AI production skill for sci-fi alien × human dialogue matrices (16:9 living-room TV & web + full 9:16 TikTok cinema vertical). Combines YouTube title/thumbnail pairing & weakest-link hook scoring, Hollywood screenwriting with crisp US TV short dialogue, unified 3-channel IP anti-cross-contamination locks (Look Up Human / Not First Human / Quiet Now Human, unified Alien Left / Human Right axis, no alien back glow, 35mm film), anti-green-screen 5-law physical blocking, dolly-vs-zoom camera physics & banned AI moves, 45-60 shot bilingual Seedance/Kling/Veo/Muse prompting, 3-tier zero-waste image routing (Nano Banana -> local codex CLI ChatGPT -> ToAPIs), 9-dimensional pre-shoot risk auditor, F0 voice-consistency & 3-tier glitch triage, native 1080p/4K 4-track ChatCut mastering (-14 LUFS / -1.5 dBTP), and retention triage.
 ---
 
-# Alien Matrix Studio v3.5
+# Alien Matrix Studio v4.0 (Complete Unified Cinema Production System)
 
-A battle-tested, **7-stage prestige pipeline** for producing high-retention sci-fi dialogue episodes (5-minute YouTube 16:9 documentaries + full 9:16 TikTok cinema vertical packs) — engineered to eliminate the talking-head wallpaper look, camera snap-back, teleporting continuity breaks, `0.00s` audio bleed, voice-actor drift, and under-loud `-19 LUFS` flat exports caught in our 4-episode post-mortem audit.
+A single, cross-agent, battle-tested **8-Stage Production System** for US YouTube cinematic AI storytelling (`4–10` minute sci-fi dialogues, cosmic thought experiments, and documentary-dramas watched primarily on **living-room TVs — `73.3%` TV watch time, `75.9%` age 45+**).
 
-> **v3.5 Key Changes (replacing v3.0)**
-> - **Hard visual variety floor**: `40%–50%` pure spectacle/macro B-Roll + 3-angle empty scene plates + matched-lighting OTS + `2–3s` silent reaction shot pool (no more 60%–82% floating close-ups).
-> - **4-Ledger continuity & editorial decoupling**: Scene/Weather/Light, Costume/Glasses/Prop, Standing/Axis, Emotion/Setup-Payoff ledgers; decouple `1.5–4.5s` editorial cuts from `6–10s` generated clips (`0.5–1.0s` handles; NO `0.00s` zero-gap slicing).
-> - **Anti-snap-back & 3-mode voice tagging**: Never intercut adjacent clips starting from the exact same static frame; explicitly tag `SPEAKING` / `SILENT REACTION (MOUTH CLOSED)` / `VOICEOVER (NO SPEAKER ON SCREEN)`.
-> - **Native 1080p 4-track audio + `-14 LUFS` mastering**: `1920×1080` timeline, Dialogue + continuous Room Tone + SFX + mood-matched segmented BGM + smooth 25ms-ramped pre-climax silence vacuum + `scripts/master_finishing.py` automated blackbar/dark-outage/LUFS audit & linear mastering.
-> - **Dual-color keyword-highlight cinema subtitles** synced to exact spoken onset (no spoil-ahead pop-in).
+**What v4.0 unifies**:
+- All **v3.5 industrial pipeline & post-mastering assets** (4 continuity ledgers, `40%–50%` B-Roll, 3-angle empty plates, `F0 <=15 Hz` voice check, 3-tier glitch triage, ChatCut native 1080p/4K 4-track audio, dual-color highlight subtitles, `master_finishing.py` `-14 LUFS` + blackbar/dark-outage blocker, full 9:16 TikTok pack).
+- All **US YouTube Cinema Director v2.0 upgrades** (3 distilled open-source repos — see [NOTICE.md](NOTICE.md) — paired Title–Thumbnail lint, 11 sci-fi hook formulas & weakest-link scoring, Hollywood 5-min Truby spine & crisp US TV dialogue, anti-green-screen 5 physical grounding laws, strict dolly-vs-zoom & banned AI moves, unified 3-channel IP locks, bilingual Seedance/Kling/Veo/Muse prompts, and the 9-dimensional `audit_cinema_script.py` pre-shoot auditor).
+- **Verified 3-tier zero-waste image routing** (built-in Nano Banana → local `codex` CLI ChatGPT membership → ToAPIs paid fallback).
 
 ---
 
-## Stage 0 — Matrix Isolation, Universe Bible (`BIBLE.md`) & 3-Rule Routing
+## Stage 0 — Matrix Isolation, Unified 3-Channel IP Locks & 3-Tier Image Routing
+
+Read [references/ip-visual-locks.md](references/ip-visual-locks.md) and your local `BIBLE.md` (template: [references/bible-template.md](references/bible-template.md)) before every episode.
 
 1. **One episode per fresh session, one folder per IP/episode.** Never mix two series or cast members in the same conversation context.
-2. **Before writing ANY storyboard, keyframe, or video prompt, read BOTH:**
-   - Your local `BIBLE.md` (template: [references/bible-template.md](references/bible-template.md)) — locking character English anchors, **180° screen axis** per IP, voice gender locks, approved public URLs, and `_RETIRED_*` asset quarantine.
-   - **[references/cinema-directing-bible.md](references/cinema-directing-bible.md)** (**v3.5 mandatory**) — locking ARRI/focal-length optics, shot-size escalation, `<=12%` scale anchor, `4:1`/`8:1+` lighting ratios, 4-ledger continuity, 3-tier glitch triage, and the **8-point cinema gate**.
-3. **Image-generation routing rule**: Prefer your host's built-in Nano Banana / `image-generator` first; fall back to ToAPIs `gemini-nano-banana-3` API on 503/rate-limits. **Never** manually stitch/composite banners or key art with PIL/FFmpeg.
-4. **Hard Exclusions (Never Adopt)**:
-   - NO `1.5s` static poster intro before frame 0 (kills YouTube 0–3s hook retention).
-   - NO vertical soap-opera tropes (slap-face cliches break hard sci-fi tone).
-   - NO `"keep camera completely locked during dialogue"` rules.
+2. **Strict 3-Channel Isolation & Unified 180° Axis (`Alien LEFT → | Human RIGHT ←`)**:
+   - **`ip1` — Look Up Human**: Alien Woman LEFT `→` | Ethan (Human Man) RIGHT `←`. Pearl-white suit, pale-blue diamond sternum core (front chest ONLY), NO glasses on Ethan.
+   - **`ip2` — Not First Human (`@NotFirstHuman`)**: Lyraen (Alien Woman) LEFT `→` | Marcus (Human Man) RIGHT `←` *(unified; legacy archived `1229`/`EP02` plates predated unification)*. Wire-frame glasses + tan/camel jacket on Marcus; black leather V-neck w/ antique-gold embroidery on Lyraen.
+   - **`ip3` — Quiet Now Human**: Vaelen (Alien Man) LEFT `→` | Clara (Human Woman) RIGHT `←`. **⚠️ Voice gender FLIPPED**: Vaelen = deep male / Clara = urgent female. Opening `(Faces only.)` NEVER pure black void.
+   - **Future channels (IP 4+)**: Alien LEFT `→` | Human RIGHT `←`.
+3. **Global Hard Visual Constraints**:
+   - **NO Glowing Elements on Alien Back**: Explicitly enforce `NO glowing elements, lights, spines, or cores on alien's back` (especially critical in rear-shoulder OTS shots).
+   - **35mm Film Photorealism**: `ARRI Master Primes`, `35mm / 50mm T2.0 / 85mm T1.8`, subtle `35mm` grain, halation, `24fps` motion blur, real skin pores. Ban `4K / hyperrealistic / HDR glow` boosters.
+   - **Zero Garbled On-Screen Text**: Never ask AI models to render multi-line UI, subtitles, or dense charts. Post-production HUD callouts only (**`<=5` English words** max).
+   - **Physical & Era Truth**: Zero wind/floating hair/smoke in space or lunar vacuum; zero unsuited deep-sea standing; zero modern tech in prehistoric/historical eras; zero single-shot magic era morphs.
+4. **3-Tier Zero-Waste Image Routing**:
+   1. **Built-in `image-generator` (Nano Banana / Nano Banana Pro)** first — best for character-consistent keyframes & turnaround sheets.
+   2. **Local `codex` CLI (`Logged in using ChatGPT` built-in `image_generation`)** — **zero extra API spend!** Strong fallback on 503/rate-limits AND primary for empty location plates, cosmic B-Roll, and thumbnail layouts (`codex exec --skip-git-repo-check --ephemeral --approve-for-me -C "<out_dir>"`, verified `1664×936` exact 16:9 PNG in ~1 min).
+   3. **ToAPIs `gemini-nano-banana-3` API** paid fallback ONLY when both built-in Nano Banana and local `codex` CLI are unavailable.
+   4. **NEVER** manually composite covers, banners, or keyframes with PIL / FFmpeg.
+5. **Hard Exclusions**: NO `1.5s` static poster intro · NO 65s TikTok cutdown · NO vertical soap-opera tropes · NO static locked talking-head cameras · NO monetization-risk gore/violence/hate symbols.
 
 ---
 
-## Stage 1 — Script Economy, 4-Ledger Continuity & 3-Hat Audit
+## Stage 1 — YouTube Packaging, 3s Hook, Cover Payoff & US TV Dialogue
 
-1. **Cut `~30%` filler 1-word back-channel lines** (`"Psyche?"`, `"The Sun?"`, `"Life?"`) that force exhausting ping-pong cuts.
-2. Drive narrative with **But / Therefore** causality, a **3-beat visual motif**, and an **opening-to-ending mirror**.
-3. **0–3s Hook Rule**: Open immediately mid-conflict with **active visual spectacle + counter-intuitive hook line** inside a unified sci-fi world (no pitch-black void, no static talking-head warmup, no static poster card).
-4. **Fill the 4-Ledger Continuity Table** (details in [references/cinema-directing-bible.md](references/cinema-directing-bible.md)) before spending any credits:
-   - ① Fact & Timeline Ledger
-   - ② Scene / Weather / Lighting Ledger (zero 12s teleports between sunlit bridges and overcast towers)
-   - ③ Costume / Eyewear / Prop & Standing Ledger (match jacket pockets/zippers, glasses shape, sit/stand posture, 180° axis)
-   - ④ Emotion & Setup-Payoff Ledger (zero crying-to-blank-stare resets)
-5. Run a **3-Hat Self-Audit**: **Writer** → **Script Supervisor** → **Producer** (`40%–50%` B-Roll budget check).
+Read [references/youtube-packaging-retention.md](references/youtube-packaging-retention.md) and [references/hollywood-screenwriting-craft.md](references/hollywood-screenwriting-craft.md).
 
----
-
-## Stage 2 — Scene Asset Kit & Keyframe QA (Zero Talking-Head Deserts)
-
-Before spending video credits, inspect every approved 16:9 keyframe using a **read-only subagent**:
-
-- **Hard Visual Ratio**: Plan **`40%–50%` pure spectacle / environment / macro B-Roll** covering the opening `0–20s` and finale climax as well as mid-act revelations.
-- **Per-Scene Asset Trio**:
-  - **3-angle empty environment plates** (front / geometrically flipped reverse / `EWS` scale plate with human height `<=12%` of frame).
-  - **Matched-lighting OTS** (over-the-shoulder) and single-speaker close-ups matching the exact same sky, weather, and key/rim light.
-  - **Hero Prop Turnaround**: `#2B2D30` neutral-gray 3-view sheet for recurring props (sample tubes, golden records, handheld consoles).
-- **Silent Reaction Pool**: Generate `3–4` cheap `2–3s` (`4–5s` raw) silent listening/shock clips (`MOUTH CLOSED`) per episode to cover J/L audio edits and create genuine breathing pauses.
-- **Post-Only Anti-Digital HUD**: Never ask video models to animate dense digits/charts; overlay post graphics at `<=5` English words with wide tracking.
+1. **Title + Thumbnail = ONE Paired Click Surface**:
+   - **Zero duplicate content words** between Title and Thumbnail (*different words, same promise*).
+   - Thumbnail text: **`<=3` words max**, bottom-right corner 100% dark & empty (YouTube timestamp badge).
+   - Title: **`<=60` chars** desktop / core subject survives inside **`40` chars** mobile; content word in first 3 words; **1 concrete number, date, or proper noun**; max **2 ALL-CAPS**; ban vague hype.
+2. **3-Second Hook & 15-Second Cover Payoff**:
+   - Draft **5 hooks** across the 11 sci-fi/docu-drama formulas → score on weakest-link rubric (`0.60 * mean + 0.40 * min`) → keep top 2 (`>=72` **STRONG**).
+   - Active hook starts at **`00:00.2`** (zero black fade, zero static poster card). **Sentence 1 confirms the Title/Thumbnail promise**; promised visual artifact appears inside **`20s`**.
+3. **5-Minute Truby Spine & Crisp US TV Dialogue**:
+   - Designing Principle + Five Anchors + 7-step accordion spine (`0:00–5:00`), never ending with `"In conclusion..."`.
+   - **Single-breath ceiling**: target **`6–22`** English words/line (**hard max `<=35`** words/turn unless split across B-Roll beats).
+   - **De-translationese**: ban stiff filler (*"As a matter of fact"*, *"It is worth noting"*, *"What you mean to say"*). Natural contractions for human vs. crisper uncontracted cadence for alien.
+   - **Density**: cut **`~30%`** pointless 1s filler nods; every `5–10s` block advances a new fact, reversal, or stake. Convert every duologue into a **Trialogue** (3rd physical object/barrier between speakers). Weave **serialized lore callbacks** to convert `98.9%` new viewers into returning fans.
 
 ---
 
-## Stage 3 — NolanX 8-Point Gate, Anti-Snap-Back & 3-Mode Voice Tagging
+## Stage 2 — 4 Continuity Ledgers, Scene Asset Kit & Keyframe QA
 
-Read [references/cinema-directing-bible.md](references/cinema-directing-bible.md) and [references/nolanx-prompt-playbook.md](references/nolanx-prompt-playbook.md) before drafting prompts.
+Read [references/cinema-directing-bible.md](references/cinema-directing-bible.md).
 
-1. **Pass the mandatory 8-Point Cinema Pre-Flight Checklist on EVERY shot** (optical lens + DoF, shot-size escalation & `<=12%` scale anchor, `4:1`/`8:1+` lighting ratio, **1 action + 1 monotonic camera move** passing the 6-slot lint, playable micro-beats, 180° axis + dry audio, 4-ledger continuity, anti-snap-back & 3-mode voice tagging).
-2. **Decouple Editorial Shots (`1.5–4.5s`) from Generation Clips (`6–10s`)**:
-   - Include **`0.5–1.0s` head/tail trim handles** on every clip.
-   - **FORBIDDEN**: Stuffing 4 alternating beat lines into one static-start clip and slicing them with `0.00s` gaps.
-   - **FORBIDDEN**: Intercutting two clips that start from the exact same static first frame back-to-back (triggers camera snap-back and background time-reversal like falling meteors resetting). Always interpose a B-Roll cutaway, OTS, or silent reaction shot!
-3. **3-Mode Explicit Voice Tagging (append dry-voice / NO-BGM suffix to EVERY clip)**:
-   - `SPEAKING ON SCREEN` — exact lip-sync speaker only; listeners silent mouth closed.
-   - `SILENT REACTION — MOUTH CLOSED` — zero spoken words, natural breath/blink/reaction only.
-   - `VOICEOVER — NO SPEAKER ON SCREEN` — explicit gender lock (e.g., `young woman's voice, NEVER male voice`).
-4. **Always pass only `first_frame_image`** (except intentional locked-frame timelapse morphs sharing identical foreground anchors). Fix symmetric-outfit axis flips for `$0` with `ffmpeg -vf hflip`.
-
----
-
-## Stage 4 — 4-Clip Pilot Gate → Full Concurrent Batch
-
-1. Generate fresh random `client_request_id` values via Node crypto (`toapis-<unix>-<8hex>`). Track every `client_request_id`, `task_id`, public URL, cost, status, and QA verdict in `toapis_tracker.json`.
-2. **Pilot Gate first (4 clips, ~$0.40)**: opening spectacle hook, key B-Roll/timelapse morph, matched-lighting OTS or emotional CU centerpiece, and finale hold.
-3. Once the pilot passes QA, upload approved keyframes once (reuse URLs across shots & covers), submit batches of 9–10, poll via timers (never shell `sleep`), and download outputs into `videos/M01.mp4..MXX.mp4`. Never resubmit a `running` or `unknown` task.
+1. **Fill All 4 Continuity Ledgers** before spending any credits:
+   - ① Facts & Timeline Ledger
+   - ② Location, Weather, Lighting Ratio (`4:1` / `8:1+`) & Physics Ledger
+   - ③ Wardrobe, Props, Posture & 180° Axis Ledger (zero sitting↔standing teleports or outfit swaps)
+   - ④ Emotional Arc & 3-Beat Visual Motif Ledger (preserve shock/grief across cuts)
+2. **Run a 3-Hat Self-Audit**: **Writer → Script Supervisor → Producer**.
+3. **Hard Visual Asset Kit**:
+   - **`40%–50%` pure spectacle / environment / macro B-Roll** (including opening `0–20s` and finale climax).
+   - **3-angle empty plates** per location (front / geometrically flipped reverse / `EWS` scale anchor with human height `<=12%` frame).
+   - **Matched-lighting OTS (`>=10`)** + single-speaker CUs + **`>=4` dedicated `2–3s` `SILENT REACTION (MOUTH CLOSED)`** clips.
+   - **Hero prop turnaround**: `#2B2D30` neutral-gray 3-view sheet for recurring props.
 
 ---
 
-## Stage 5 — Objective Acoustic + Visual QA & 3-Tier Glitch Triage
+## Stage 3 — Anti-Green-Screen Blocking, Physical Camera Rules & Bilingual Prompting
 
-Run [scripts/audit_audio_and_sheets.py](scripts/audit_audio_and_sheets.py) on every downloaded batch, then delegate visual inspection to parallel read-only subagents:
+Read [references/anti-greenscreen-blocking-directing.md](references/anti-greenscreen-blocking-directing.md) and [references/nolanx-prompt-playbook.md](references/nolanx-prompt-playbook.md).
+
+1. **5 Physical Grounding Laws (Every Character Shot Needs `>=2`)**:
+   - **(1) Tactile Contact / Active Prop** (grip cold rail, wipe condensation, brace on basalt, pin fluttering printout).
+   - **(2) Purposeful Locomotion** (walk-and-talk / motivated steps with **6-input blocking**: who, start, end, object touched, eyeline, bodily signal).
+   - **(3) Environmental Pushback** (wind whips collar, mist beads on jacket, glare squint, cold breath vapor, sweeping shadow).
+   - **(4) 3-Layer Depth Sandwich** (blurred physical Foreground → interacting Midground actor → Background stake).
+   - **(5) Desire-Driven Power Staging** + anti-twin sync (*"Their movements are not synchronized."*).
+2. **Three-Jobs Rule, Murch Rule of Six & Fincher Motivation**:
+   - Every shot must change emotion, advance physical action/info, OR increase pressure — **delete decorative wallpaper**.
+   - Priority: `Emotion (51%) > Story (23%) > Rhythm (10%) > Eye-trace (7%) > 2D Axis (5%) > 3D Space (4%)`.
+   - Every camera move answers *"what changed?"*.
+3. **Physical Camera Mechanics & Hard-Banned AI Moves**:
+   - **Strictly distinguish Dolly (推轨/横移 — physical parallax shift) vs. Optical Zoom (变焦 — zero parallax, flat compression).**
+   - **Hard-banned AI collapse moves**: **`360°` orbit** (cap arcs at `15°–30°`), **high-speed FPV tracking hero**, **static foreground + ultra-fast background timelapse/hyperlapse**, **`Static` dead tripod talking-heads**, and **adjacent duplicate first-frame push-ins** (spring-bounce snap-back).
+4. **45–60 Shot Cadence, I2V Drift Shield & Bilingual Multi-Model Prompts**:
+   - Target **`45–60` shots** per ~5-min episode (**avg `4–6s`/shot**), alternating grounded character anchors with **`40%–50%` pure B-Roll** (`0.5–1.0s` generation handles; `0` mixed-voice shots).
+   - **Camera direction FIRST** (first 30–40% of tokens); on `first_frame_image` clips, don't re-describe static pixels.
+   - **3-Mode Explicit Voice Tagging + Dry Suffix** on every clip:
+     - `[VOICE MODE: SPEAKING ON SCREEN]` — single speaker lip-sync ONLY; `All other characters remain quiet with mouth closed.`
+     - `[VOICE MODE: SILENT REACTION — MOUTH CLOSED]` — zero speech, zero lip motion.
+     - `[VOICE MODE: VOICEOVER — NO SPEAKER ON SCREEN]` — explicit gender lock.
+     - Suffix: `NO background music, NO ambient score or synth pad, dry clean dialogue voice only.`
+   - Output **10-column bilingual CN/EN tables** ready for **Seedance 2.5 / Kling 3.0 / Veo 3.1 / Muse Video 2**.
+
+---
+
+## Stage 4 — Mandatory 9-Dimensional Pre-Shoot Minefield Audit
+
+**Mandatory BEFORE spending ANY image or video generation credits**:
 
 ```bash
-python3 scripts/audit_audio_and_sheets.py \
-  --videos-dir ./videos \
-  --out-dir ./qa_sheets \
-  --fps 1
+python3 scripts/audit_cinema_script.py \
+  --ip ip1 \
+  --title "An Alien Explains Why Space Around Earth Is Sealed Off" \
+  --thumb "QUARANTINE ZONE" \
+  --hook "You are not alone among 200 billion stars. Your world is locked in quarantine—and nobody will warn you why." \
+  --storyboard ./storyboard.md \
+  --script ./script_lines.txt
 ```
 
-Catch defects before editing:
-- **Voice-actor drift (`F0` check)**: Flag any character whose median `F0` drifts **`>15 Hz`** across clips (switch to unified TTS voiceover over reaction/B-Roll shots or regenerate).
-- **Sample-rate / bitrate anomaly**: Flag clips dropping below `48000 Hz` or unusually small file sizes.
-- **3-Tier Glitch Triage & 2-Strike Rule**:
-  1. **Tier 1 — Edit around it (`$0`)**: Trim tail glitch, cover with a `2–3s` silent reaction shot or B-Roll cutaway, or apply `hflip` for symmetrical axis flips.
-  2. **Tier 2 — Frame patch / inpaint (`low cost`)**: Fix static HUD/edge artifacts on frame 0 locally and patch.
-  3. **Tier 3 — Regenerate (last resort)**: **2-Strike Rule** — if a shot fails twice with the same prompt/framing, immediately simplify the camera move or change shot size.
+Automatically verifies all **9 gates**:
+1. Paired Title + Thumbnail lint (`0–100`, duplicates, `<=3` thumb words, `40/60` char survival, hype)
+2. 5-Property Weakest-Link Hook score (`STRONG >=72` / `WORKABLE 55–71` / `WEAK <55`)
+3. Anti-Green-Screen Grounding % (`>=2` physical anchors & core physical action across character shots)
+4. IP Cross-Contamination, Alien Back Glow & Garbled On-Screen Text (`--ip ip1|ip2|ip3` + legacy aliases)
+5. Single-Frame Element Overload (dense/stacked prompts in short clips)
+6. Anachronisms & Physical Impossibilities (ignores valid negated bans like `no wind` / `NO glowing elements, lights, or core on back`, strips quoted dialogue before vacuum checks)
+7. YouTube Monetization / Throttling Risk (gore, extreme violence, self-harm, hate symbols, nudity)
+8. AI-Collapse Camera Moves & Pacing/Ratio (`360°`, hero FPV, static-FG hyperlapse, `Static`, ambiguous zoom, `45–60` shots, `4–6s` avg, `40%–50%` B-Roll, **adjacent duplicate anchors**, **mixed voices**)
+9. US TV Crisp Dialogue (monologues `>35` words, translationese/filler openings)
 
 ---
 
-## Stage 6 — Native 1080p ChatCut 4-Track Finishing & `-14 LUFS` Master Gate
+## Stage 5 — 4-Clip Pilot Gate → Concurrent Batch & 3-Tier Glitch Triage
 
-See [references/chatcut-and-distribution.md](references/chatcut-and-distribution.md) for exact presets and BGM mood pairings.
+1. **Pilot Gate first (4 clips, ~$0.40)**: opening hook, hero B-Roll/timelapse morph, matched OTS or emotional CU centerpiece, and finale hold. Track random `client_request_id` (`toapis-<unix>-<8hex>`), task IDs, URLs, cost, and QA status in `toapis_tracker.json`.
+2. **Acoustic + Visual QA** (delegate visual inspection to parallel read-only subagents):
+   ```bash
+   python3 scripts/audit_audio_and_sheets.py --videos-dir ./videos --out-dir ./qa_sheets --fps 1
+   ```
+   - **Voice-actor drift (`F0` check)**: flag any character whose median `F0` drifts **`>15 Hz`** across clips.
+   - **3-Tier Glitch Triage & 2-Strike Rule**: Tier 1 (trim/cover with reaction or B-Roll, `hflip` symmetric flips) → Tier 2 (frame patch/inpaint) → Tier 3 (regenerate **max 2 attempts**, then simplify camera/angle).
 
-1. **Extract word-level timestamps & build cut plan + `<=52`-char SRT**:
+---
+
+## Stage 6 — Native 1080p / 4K Living-Room TV ChatCut 4-Track Edit & `-14 LUFS` Master
+
+Read [references/us-tv-production-post-mastering.md](references/us-tv-production-post-mastering.md) and [references/chatcut-and-distribution.md](references/chatcut-and-distribution.md).
+
+1. **Extract timestamps & build cut plan + `<=52`-char SRT**:
    ```bash
    python3 scripts/extract_whisper_timestamps.py --videos-dir ./videos --out ./transcripts.json --model small.en
    python3 scripts/build_cut_plan.py \
@@ -116,35 +155,50 @@ See [references/chatcut-and-distribution.md](references/chatcut-and-distribution
      --out-plan ./chatcut_cut_plan.json --out-srt ./episode_en.srt \
      --fps 24 --max-chars 52 --black-seconds 1.5
    ```
-2. **Assemble in ChatCut Desktop on a NATIVE `1920×1080 @ 24fps` timeline** (NEVER edit at 720p and upscale!):
-   - Leave **`0.4–1.2s` natural breathing pauses** using J/L cuts over B-Roll or silent reaction shots.
-   - Apply **`2–4` frame audio fade-in/fade-out** on every spoken edit boundary (NO `0.00s` zero-gap hard cuts!).
-   - **4-Track Audio**:
-     - `A1 Dialogue` (`anchor`)
-     - `A2 Continuous Ambience / Room Tone` (eliminates "cliff ↔ vacuum booth" noise drops across B-Roll!)
-     - `A3 SFX & Transitions` (impacts, rain, lava, risers, whooshes)
-     - `A4 Mood-Matched Segmented BGM` (`follower`, `duckDepthDb: -7`, `36f` chapter crossfades; **never** score dread/extinction with upbeat plucky strings!)
-   - **Dual-Color Keyword-Highlight Cinema Subtitles**: White bold `#FFFFFF` + amber-gold `#FFD166` or ice-cyan `#7DD3FC` highlights on key numbers/twist words, strong contrast over bright scenes, **pop IN strictly at spoken onset** (never spoil-ahead).
-   - **Clean Ending**: Smooth `1.0–1.5s` audio fade-out before the `36f` (`1.5s`) `#000000` black card.
-3. **Run automated master audit & linear `-14 LUFS / -1.5 dBTP` finishing** ([scripts/master_finishing.py](scripts/master_finishing.py)):
+2. **Native `1920×1080` or `3840×2160` @ `24fps` ChatCut Timeline** (never 720p upscale):
+   - Zero `0.00s` audio splice bleed; keep `0.4–1.2s` natural pauses + `2–4` frame crossfade/fades.
+   - **4 Tracks**: `A1` Dialogue (`anchor`) + `A2` Continuous Room Tone ambience across B-Roll + `A3` Action/Transition SFX + `A4` Mood-Segmented BGM (`follower`, `duckDepthDb: -7`, `36f` crossfades; **no upbeat pizzicato under dread**) + **`1.0–1.5s` `25ms`-ramped pre-climax silence vacuum** + smooth fade-out before `1.5s` `#000000` black card.
+   - **Dual-Color Keyword-Highlight Subtitles**: synced strictly to spoken onset (never pre-spoil whole sentences).
+   - **Cost-Smart 4K TV Delivery Path**: `muse-video-2` `720p` (optional `MiniMax-H3` native `2K` on hero B-Roll) → clean un-subtitled export → Xiaoyunque `2K/4K` AI super-res (or zero-cost `Lanczos 4K + subtle 35mm grain`) → 4K timeline subtitles.
+3. **Final Master Audit & Linear `-14 LUFS / -1.5 dBTP`** ([scripts/master_finishing.py](scripts/master_finishing.py)):
    ```bash
-   # Read-only audit: letterbox bars + >=1.8s dark outages (outside final 2.5s) + LUFS/TP
    python3 scripts/master_finishing.py --input ./episode_1080p.mp4 --audit-only --report-path ./audit.json
-
-   # Lossless -c:v copy audio mastering to YouTube -14 LUFS / -1.5 dBTP (optional 25ms-ramped vacuum silence)
    python3 scripts/master_finishing.py \
-     --input ./episode_1080p.mp4 \
-     --output ./episode_1080p_mastered.mp4 \
-     --vacuum-start 228.5 --vacuum-dur 1.3
+     --input ./episode_1080p.mp4 --output ./episode_1080p_mastered.mp4 \
+     --vacuum-start 271.0 --vacuum-dur 1.2
    ```
-   *(Pass `--grade neutral-cinema --target-width 1920 --target-height 1080` to also crop hidden letterbox bars, add uniform micro-grain, and write explicit BT.709 color tags.)*
 
 ---
 
-## Stage 7 — CTR-Safe Covers & Full 9:16 Cinema Vertical Pack
+## Stage 7 — CTR-Safe Covers, Full 9:16 TikTok Pack & Retention Triage
 
-1. **YouTube 16:9 Covers (2K A/B via `gemini-nano-banana-3`)**: Title in **top-left / top-center**; **keep the entire bottom-right quadrant 100% dark and empty** so YouTube's duration badge never covers text.
-2. **TikTok 3-Piece Pack (NO 65s cutdown — ship the full cinema vertical!)**:
-   - **3:4 2K vertical cover** (title top-center safe zone; bottom 22% & far-right dark).
-   - **Full `1080×1920` 9:16 cinema vertical video** via [scripts/render_tiktok_vertical.sh](scripts/render_tiktok_vertical.sh) (`textfile=` + `expansion=none` apostrophe-safe!).
-   - **Copy & engagement kit**: 3 English hook captions + hashtags, **1-second A/B or YES/NO poll pinned comment**, FAQ reply templates, and 6 high-res stills for TikTok Photo Mode.
+1. **YouTube 16:9 2K Cover**: Title top-left/top-center, **`<=3` words** zero-overlap with Title, **bottom-right quadrant 100% dark & empty**.
+2. **Pinned Comment & Ending**: **1-second binary poll (`YES / NO` or `A / B`)** + **1 ask at end (never 3)**.
+3. **TikTok 3-Piece Pack (NO 65s cutdown!)**: `3:4` 2K vertical cover + full `1080×1920` 9:16 cinema vertical via [scripts/render_tiktok_vertical.sh](scripts/render_tiktok_vertical.sh) (`textfile=` + `expansion=none` apostrophe-safe) + copy/poll/6 stills.
+4. **Post-Publish Retention Triage**:
+   - `HOOK LEAK` (`0:00–0:30`): `<25%` drop healthy | `25–39.9%` leaking | `>=40%` severe → **fix in first 15s of script, never the edit**.
+   - `CLIFFS` (`>0.8%` sharp drop): inspect ±4s for un-signposted topic shifts or dead setup.
+   - `SLIDE`: pacing drift → **cut the middle** with breath-preserving **`0.45s` middle-trim**.
+
+---
+
+## Complete Index (9 References · 6 Scripts · Attribution)
+
+- **References**:
+  - [references/ip-visual-locks.md](references/ip-visual-locks.md) — Unified 3-channel locks (`Look Up Human`, `Not First Human`, `Quiet Now Human`), `Alien L→ / Human R←`, no back glow, 35mm, zero garbled text.
+  - [references/youtube-packaging-retention.md](references/youtube-packaging-retention.md) — 11 hook formulas, `hookscore` rubric, paired Title–Thumb lint, retention triage.
+  - [references/hollywood-screenwriting-craft.md](references/hollywood-screenwriting-craft.md) — Value-Turn Gate, 12-locations rule, Trialogue, US TV crisp short dialogue, 5-min Truby spine.
+  - [references/anti-greenscreen-blocking-directing.md](references/anti-greenscreen-blocking-directing.md) — 5 grounding laws, dolly vs. zoom, banned AI moves, 45–60 shot bilingual Seedance/Kling/Veo/Muse template.
+  - [references/us-tv-production-post-mastering.md](references/us-tv-production-post-mastering.md) — US TV analytics, 4-episode post-mortem rules, 4-track audio, 4K mastering, 3-tier Nano Banana → `codex` CLI ChatGPT → ToAPIs routing.
+  - [references/cinema-directing-bible.md](references/cinema-directing-bible.md) — NolanX 8-point gate, 4 ledgers, 3-tier glitch triage, scale anchor & HUD spec.
+  - [references/nolanx-prompt-playbook.md](references/nolanx-prompt-playbook.md) — 3-mode voice tagging, OTS, silent reaction pools, 3-angle empty plates, anti-snap-back.
+  - [references/chatcut-and-distribution.md](references/chatcut-and-distribution.md) — 1080p/4K ChatCut 4-track presets, dual-color subtitles, `-14 LUFS`, TikTok pack.
+  - [references/bible-template.md](references/bible-template.md) — Clean universe `BIBLE.md` template.
+- **Scripts** (Python 3.9+ stdlib / FFmpeg):
+  - `scripts/audit_cinema_script.py` — 9-dimensional pre-shoot minefield auditor
+  - `scripts/master_finishing.py` — Blackbar/dark-outage/LUFS audit + `25ms` vacuum silence + linear `-14 LUFS / -1.5 dBTP` master
+  - `scripts/audit_audio_and_sheets.py` — Objective `F0 <=15 Hz` voice drift + contact sheets
+  - `scripts/extract_whisper_timestamps.py` — `faster-whisper` word timestamps
+  - `scripts/build_cut_plan.py` — Monotonic DP edit plan + `<=52`-char SRT
+  - `scripts/render_tiktok_vertical.sh` — Apostrophe-safe full 9:16 cinema vertical renderer
+- **Open-Source Attribution**: [NOTICE.md](NOTICE.md) (MIT + CC BY 4.0)

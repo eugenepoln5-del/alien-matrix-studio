@@ -9,7 +9,7 @@
 | IP / Folder | Channel / Handle | Cast & Exclusive Stage | 180° Axis | Status |
 | :--- | :--- | :--- | :--- | :--- |
 | **IP 1** (`ip1_series/`) | YouTube: `<Channel Name>` | `<Alien Name>` + `<Human Name>` / `<Stage>` | Alien Left `→` / Human Right `←` | Active |
-| **IP 2** (`ip2_series/`) | YouTube: `<Channel Name>` | `<Alien Name>` + `<Human Name>` / `<Stage>` | Human Left `→` / Alien Right `←` | Active |
+| **IP 2** (`ip2_series/`) | YouTube: `<Channel Name>` | `<Alien Name>` + `<Human Name>` / `<Stage>` | Alien Left `→` / Human Right `←` (unified across matrix) | Active |
 | **TikTok Matrix** (`tiktok/`) | `@<handle>` | Reuses full 16:9 masters as **full 9:16 cinema vertical** | Matches source IP | Active |
 
 ---
@@ -17,7 +17,7 @@
 ## 2. Character Lock Phrases (Verbatim English, Required in Every Prompt)
 
 ### IP 1 — Alien Lead (`Left →` or `Right ←`)
-- **Appearance anchor**: `<skin tone, eyes, ear shape, jewelry/no jewelry, hair color & braid/clasp position, forehead clean/marked, suit material/color/trim/core>`
+- **Appearance anchor**: `<skin tone, eyes, ear shape, jewelry/no jewelry, hair color & braid/clasp position, forehead clean/marked, suit material/color/trim/core (front chest ONLY; NO glowing elements, lights, or core on back)>`
 - **Voice lock**: `clear calm cool young woman's voice (NEVER male voice)`
 
 ### IP 1 — Human Lead (`Right ←` or `Left →`)
